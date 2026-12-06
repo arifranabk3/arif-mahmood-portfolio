@@ -50,11 +50,11 @@ export interface SkillCategory {
 
 export const PERSONAL_INFO = {
   name: 'Arif Mahmood',
-  roleTitle: 'Senior Full-Stack Developer | WordPress & Shopify Specialist | UI/UX Engineer',
+  roleTitle: 'AI-Assisted Full-Stack Developer / Vibe Coder | WordPress & Shopify Specialist | UI/UX Engineer',
   shortBio:
-    'Senior Full-Stack Developer and WordPress & Shopify specialist with 13+ years of experience delivering custom themes/plugins, Shopify storefronts, PHP, Laravel, React, Next.js, Linux VPS infrastructure, and 90+ PageSpeed digital solutions.',
+    'AI-Assisted Full-Stack Developer / Vibe Coder and WordPress & Shopify specialist with 13+ years of experience delivering custom themes/plugins, Shopify storefronts, PHP, Laravel, React, Next.js, Linux VPS infrastructure, and 90+ PageSpeed digital solutions.',
   professionalSummary:
-    'Senior Full-Stack Developer and WordPress specialist with 13+ years of experience in web development, custom theme and plugin development, Shopify e-commerce, PHP, Laravel, React, Next.js, and UI/UX design. Proven ability to architect scalable web applications, integrate REST APIs and GraphQL, optimize Core Web Vitals, and manage Linux VPS server infrastructure. Proficient in AI-assisted development using Claude Code and Antigravity AI Editor, with a track record of reducing page load times by 40%, increasing mobile traffic by 50%, and consistently achieving 90+ Google PageSpeed scores.',
+    'AI-Assisted Full-Stack Developer / Vibe Coder and WordPress & Shopify specialist with 13+ years of experience in web development, custom theme and plugin development, Shopify e-commerce, PHP, Laravel, React, Next.js, and UI/UX design. Proven ability to architect scalable web applications, integrate REST APIs and GraphQL, optimize Core Web Vitals, and manage Linux VPS server infrastructure. Proficient in AI-assisted development and vibe coding using Claude Code and Antigravity AI Editor, with a track record of reducing page load times by 40%, increasing mobile traffic by 50%, and consistently achieving 90+ Google PageSpeed scores.',
   location: 'Islamabad, Pakistan',
   email: 'arifranabk@gmail.com',
   phone: '+92 300 4936838',
@@ -94,7 +94,7 @@ export const PERSONAL_INFO = {
   linkedin: 'https://www.linkedin.com/in/arif-mahmood-3b3968200/',
   headline: 'Building Digital Products That Solve Real Business Problems.',
   supportingText:
-    "I'm Arif Mahmood, an AI-powered Full-Stack Developer with 13+ years of experience building scalable web applications, Shopify & custom WordPress solutions, Linux VPS infrastructure, and modern digital experiences.",
+    "I'm Arif Mahmood, an AI-Assisted Full-Stack Developer / Vibe Coder with 13+ years of experience building scalable web applications, Shopify & custom WordPress solutions, Linux VPS infrastructure, and modern digital experiences.",
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -714,6 +714,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'Claude Code', highlight: true },
       { name: 'Antigravity AI Editor', highlight: true },
       { name: 'AI-Assisted Coding', highlight: true },
+      { name: 'Vibe Coding', highlight: true },
       { name: 'Prompt Engineering' },
     ],
   },

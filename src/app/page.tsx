@@ -71,7 +71,7 @@ export default function RedesignedLightHomePage() {
             <span className="w-2 h-2 rounded-full bg-accent-lime animate-pulse ring-2 ring-accent-forest/30" />
             <span className="text-ink-primary font-bold">Arif Mahmood</span>
             <span className="text-surface-border">/</span>
-            <span className="font-medium text-ink-forest">Senior AI-Powered Full-Stack Engineer</span>
+            <span className="font-medium text-ink-forest">AI-Assisted Full-Stack Developer / Vibe Coder</span>
           </div>
 
           <div className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-soft border border-surface-border text-xs font-mono text-ink-secondary">
@@ -113,7 +113,7 @@ export default function RedesignedLightHomePage() {
               variants={fadeIn}
               className="text-base sm:text-lg text-ink-secondary max-w-xl leading-relaxed font-normal"
             >
-              I am Arif Mahmood, an AI-powered Full-Stack Developer with 13+ years of experience delivering scalable web applications, autonomous software architectures, and high-performance WordPress systems.
+              I am Arif Mahmood, an AI-Assisted Full-Stack Developer / Vibe Coder with 13+ years of experience delivering scalable web applications, Shopify &amp; WordPress storefronts, autonomous software architectures, and high-performance systems.
             </motion.p>
 
             {/* CTAs */}
@@ -170,7 +170,7 @@ export default function RedesignedLightHomePage() {
                 <div className="relative aspect-[4/4.3] w-full rounded-3xl overflow-hidden bg-surface-soft border border-surface-borderSoft">
                   <Image
                     src={PERSONAL_INFO.heroImageUrl}
-                    alt="Arif Mahmood — AI-Powered Full-Stack Developer"
+                    alt="Arif Mahmood — AI-Assisted Full-Stack Developer / Vibe Coder"
                     fill
                     sizes="(max-width: 768px) 100vw, 500px"
                     className="object-cover object-top filter brightness-[1.01] group-hover:scale-[1.02] transition-transform duration-500"

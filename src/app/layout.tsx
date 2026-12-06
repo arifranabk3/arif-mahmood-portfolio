@@ -26,15 +26,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://arifmahmood.dev'),
   title: {
-    default: 'Arif Mahmood — Senior AI-Powered Full-Stack Developer (13+ Years Experience)',
+    default: 'Arif Mahmood — AI-Assisted Full-Stack Developer / Vibe Coder (13+ Years Experience)',
     template: '%s | Arif Mahmood Portfolio',
   },
   description:
-    'Senior AI-Powered Full-Stack Developer with 13+ years of experience delivering responsive websites, scalable web applications, custom WordPress/Laravel solutions, and modern digital architectures.',
+    'AI-Assisted Full-Stack Developer / Vibe Coder with 13+ years of experience delivering responsive websites, scalable web applications, custom WordPress/Shopify/Laravel solutions, and modern digital architectures.',
   keywords: [
     'Arif Mahmood',
+    'AI-Assisted Full-Stack Developer',
+    'Vibe Coder',
     'Full-Stack Developer',
-    'AI-Powered Developer',
     'Next.js Developer',
     'React Developer',
     'Laravel Developer',
@@ -55,14 +56,14 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://arifmahmood.dev',
-    title: 'Arif Mahmood — Senior AI-Powered Full-Stack Developer',
+    title: 'Arif Mahmood — AI-Assisted Full-Stack Developer / Vibe Coder',
     description:
-      '13+ years of professional full-stack development experience delivering scalable web applications, WordPress systems, and bespoke digital software.',
+      '13+ years of professional full-stack development experience delivering scalable web applications, Shopify/WordPress systems, and bespoke digital software.',
     siteName: 'Arif Mahmood Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Arif Mahmood — Senior AI-Powered Full-Stack Developer',
+    title: 'Arif Mahmood — AI-Assisted Full-Stack Developer / Vibe Coder',
     description: '13+ years of experience in Full-Stack, WordPress, Next.js, and Laravel development.',
   },
   robots: {
@@ -80,7 +81,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: PERSONAL_INFO.name,
-    jobTitle: 'Senior AI-Powered Full-Stack Developer',
+    jobTitle: 'AI-Assisted Full-Stack Developer / Vibe Coder',
     description: PERSONAL_INFO.shortBio,
     email: PERSONAL_INFO.email,
     telephone: PERSONAL_INFO.phone,

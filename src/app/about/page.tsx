@@ -16,9 +16,9 @@ import {
 import { PERSONAL_INFO } from '@/data/portfolioData';
 
 export const metadata: Metadata = {
-  title: 'About Arif Mahmood — AI-Powered Full-Stack Developer',
+  title: 'About Arif Mahmood — AI-Assisted Full-Stack Developer / Vibe Coder',
   description:
-    'Professional background, philosophy, and education of Arif Mahmood, an AI-powered full-stack developer with 13+ years of experience based in Islamabad, Pakistan.',
+    'Professional background, philosophy, and education of Arif Mahmood, an AI-Assisted Full-Stack Developer / Vibe Coder with 13+ years of experience based in Islamabad, Pakistan.',
 };
 
 export default function AboutPage() {
@@ -82,7 +82,7 @@ export default function AboutPage() {
               13+ Years of Production Engineering
             </h2>
             <p className="text-base text-ink-secondary leading-relaxed">
-              I am a senior AI-powered Full-Stack Developer with over <strong className="text-ink-primary font-semibold">13 years of professional hands-on experience</strong> architecting, building, and deploying high-traffic web applications, custom enterprise software, and scalable SaaS platforms.
+              I am a senior <strong className="text-ink-primary font-semibold">AI-Assisted Full-Stack Developer / Vibe Coder</strong> with over <strong className="text-ink-primary font-semibold">13 years of professional hands-on experience</strong> architecting, building, and deploying high-traffic web applications, custom enterprise software, and scalable SaaS platforms.
             </p>
             <p className="text-base text-ink-secondary leading-relaxed">
               My engineering stack unites modern reactive frameworks (<strong className="text-ink-primary font-semibold">React, Next.js, TypeScript</strong>) with resilient backend ecosystems (<strong className="text-ink-primary font-semibold">PHP, Laravel, Node.js, Express, MySQL, MongoDB</strong>) and custom WordPress development (bespoke themes, custom plugin architecture, and headless CMS integrations).
