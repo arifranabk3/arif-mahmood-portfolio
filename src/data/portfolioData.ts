@@ -498,11 +498,11 @@ export const CLIENT_WEBSITES: ClientWebsite[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    period: 'November 2020 – Present',
+    period: 'November 2020 – October 2026',
     role: 'AI-Powered Full-Stack, UI/UX & WordPress Developer',
     company: 'Zam Solutions',
     location: 'Islamabad, Pakistan',
-    isCurrent: true,
+    isCurrent: false,
     responsibilities: [
       'Architect and develop responsive and scalable web applications utilizing React, Next.js, PHP, and Laravel.',
       'Design, engineer, and maintain custom WordPress themes and high-performance custom plugins.',
