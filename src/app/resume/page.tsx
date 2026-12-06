@@ -61,6 +61,14 @@ export default function ResumePage() {
               </a>
               <span>·</span>
               <span>{PERSONAL_INFO.phone}</span>
+              <span>·</span>
+              <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noopener noreferrer" className="text-surface-forest font-semibold hover:underline">
+                LinkedIn
+              </a>
+              <span>·</span>
+              <a href={PERSONAL_INFO.github} target="_blank" rel="noopener noreferrer" className="text-surface-forest font-semibold hover:underline">
+                GitHub
+              </a>
             </div>
           </div>
 
@@ -81,7 +89,7 @@ export default function ResumePage() {
             // Professional Summary
           </h3>
           <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
-            {PERSONAL_INFO.shortBio} Expertise includes PHP, Laravel, JavaScript, React, Next.js, and WordPress, alongside custom theme and plugin development, headless CMS architecture, RESTful API integration, performance optimization, and AI-assisted development workflows.
+            {PERSONAL_INFO.professionalSummary}
           </p>
         </div>
 
@@ -136,11 +144,39 @@ export default function ResumePage() {
         <div className="space-y-3 pt-4 border-t border-surface-border">
           <h3 className="text-xs font-mono uppercase tracking-widest text-surface-forest font-bold flex items-center gap-2">
             <GraduationCap className="w-4 h-4 text-surface-forest" />
-            <span>Formal Education</span>
+            <span>Education &amp; Credentials</span>
           </h3>
-          <div className="text-xs font-mono text-ink-secondary space-y-0.5">
-            <p className="text-ink-primary font-bold text-sm">{PERSONAL_INFO.education.degree}</p>
-            <p className="text-ink-secondary">{PERSONAL_INFO.education.institution} ({PERSONAL_INFO.education.years})</p>
+          <div className="space-y-3 text-xs font-mono text-ink-secondary">
+            {PERSONAL_INFO.educationHistory.map((edu, idx) => (
+              <div key={idx} className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-2.5 border-b border-surface-border/60 last:border-b-0 last:pb-0">
+                <div>
+                  <p className="text-ink-primary font-bold text-sm">{edu.degree}</p>
+                  <p className="text-ink-secondary">{edu.institution}</p>
+                </div>
+                <span className="text-surface-forest font-bold">{edu.years}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Additional Information */}
+        <div className="space-y-3 pt-4 border-t border-surface-border">
+          <h3 className="text-xs font-mono uppercase tracking-widest text-surface-forest font-bold">
+            // Additional Information
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-mono">
+            <div className="p-3.5 rounded-2xl bg-surface-soft border border-surface-border space-y-1">
+              <p className="text-ink-muted uppercase text-[10px] font-bold">Languages</p>
+              <p className="text-ink-primary font-semibold">{PERSONAL_INFO.languages}</p>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-surface-soft border border-surface-border space-y-1">
+              <p className="text-ink-muted uppercase text-[10px] font-bold">Work Authorization</p>
+              <p className="text-ink-primary font-semibold">{PERSONAL_INFO.workAuthorization}</p>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-surface-soft border border-surface-border space-y-1">
+              <p className="text-ink-muted uppercase text-[10px] font-bold">Availability</p>
+              <p className="text-surface-forest font-bold">{PERSONAL_INFO.availability}</p>
+            </div>
           </div>
         </div>
 

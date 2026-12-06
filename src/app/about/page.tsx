@@ -11,6 +11,7 @@ import {
   Cpu,
   Layers,
   Award,
+  ExternalLink,
 } from 'lucide-react';
 import { PERSONAL_INFO } from '@/data/portfolioData';
 
@@ -99,10 +100,14 @@ export default function AboutPage() {
               </span>
               <span>Formal Education</span>
             </h3>
-            <div className="p-5 rounded-2xl bg-surface-pure border border-surface-border space-y-1">
-              <p className="text-ink-primary font-bold text-base">{PERSONAL_INFO.education.degree}</p>
-              <p className="text-ink-secondary text-sm font-mono">{PERSONAL_INFO.education.institution}</p>
-              <p className="text-ink-forest text-xs font-mono font-bold pt-1">{PERSONAL_INFO.education.years}</p>
+            <div className="space-y-3">
+              {PERSONAL_INFO.educationHistory.map((edu, idx) => (
+                <div key={idx} className="p-5 rounded-2xl bg-surface-pure border border-surface-border space-y-1">
+                  <p className="text-ink-primary font-bold text-base">{edu.degree}</p>
+                  <p className="text-ink-secondary text-sm font-mono">{edu.institution}</p>
+                  <p className="text-ink-forest text-xs font-mono font-bold pt-1">{edu.years}</p>
+                </div>
+              ))}
             </div>
           </div>
         </div>
@@ -168,11 +173,29 @@ export default function AboutPage() {
                 <span className="text-surface-pure font-bold text-xs font-mono">{PERSONAL_INFO.phone}</span>
               </div>
 
+              <div className="flex items-center justify-between pb-3 border-b border-surface-borderDark">
+                <span className="text-ink-onDarkMuted text-xs font-mono">LinkedIn</span>
+                <a
+                  href={PERSONAL_INFO.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent-lime font-bold hover:underline text-xs font-mono inline-flex items-center gap-1"
+                >
+                  <span>in/arifmahmood</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
+
+              <div className="flex items-center justify-between pb-3 border-b border-surface-borderDark">
+                <span className="text-ink-onDarkMuted text-xs font-mono">Languages</span>
+                <span className="text-surface-pure font-bold text-xs font-mono">{PERSONAL_INFO.languages}</span>
+              </div>
+
               <div className="flex items-center justify-between pt-1">
-                <span className="text-ink-onDarkMuted text-xs font-mono">Status</span>
+                <span className="text-ink-onDarkMuted text-xs font-mono">Availability</span>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-forestDark border border-accent-lime/40 text-accent-lime font-mono text-xs font-bold">
                   <span className="w-1.5 h-1.5 rounded-full bg-accent-lime animate-pulse" />
-                  <span>Available for Hire</span>
+                  <span>{PERSONAL_INFO.availability} · Worldwide</span>
                 </span>
               </div>
             </div>

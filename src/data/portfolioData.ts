@@ -36,6 +36,12 @@ export interface ExperienceItem {
   achievements?: string[];
 }
 
+export interface EducationItem {
+  degree: string;
+  institution: string;
+  years: string;
+}
+
 export interface SkillCategory {
   category: string;
   tagline: string;
@@ -44,17 +50,40 @@ export interface SkillCategory {
 
 export const PERSONAL_INFO = {
   name: 'Arif Mahmood',
-  roleTitle: 'AI-Powered Full-Stack Developer | Web Application Development | UI/UX | WordPress',
-  shortBio: 'AI-Powered Full-Stack Developer with 13+ years of experience delivering responsive websites, scalable web applications, and user-focused digital solutions.',
+  roleTitle: 'Senior Full-Stack Developer | WordPress & Shopify Specialist | UI/UX Engineer',
+  shortBio:
+    'Senior Full-Stack Developer and WordPress & Shopify specialist with 13+ years of experience delivering custom themes/plugins, Shopify storefronts, PHP, Laravel, React, Next.js, Linux VPS infrastructure, and 90+ PageSpeed digital solutions.',
+  professionalSummary:
+    'Senior Full-Stack Developer and WordPress specialist with 13+ years of experience in web development, custom theme and plugin development, Shopify e-commerce, PHP, Laravel, React, Next.js, and UI/UX design. Proven ability to architect scalable web applications, integrate REST APIs and GraphQL, optimize Core Web Vitals, and manage Linux VPS server infrastructure. Proficient in AI-assisted development using Claude Code and Antigravity AI Editor, with a track record of reducing page load times by 40%, increasing mobile traffic by 50%, and consistently achieving 90+ Google PageSpeed scores.',
   location: 'Islamabad, Pakistan',
   email: 'arifranabk@gmail.com',
   phone: '+92 300 4936838',
   experienceYears: '13+',
+  languages: 'English (Professional) · Urdu (Native)',
+  workAuthorization: 'Available for remote work, freelance, and full-time positions worldwide',
+  availability: 'Immediate',
   education: {
     degree: 'Bachelor of Arts (BA)',
     institution: 'Punjab University, Lahore',
     years: '2011–2013',
   },
+  educationHistory: [
+    {
+      degree: 'Bachelor of Arts (BA)',
+      institution: 'Punjab University · Lahore, Pakistan',
+      years: '2011 – 2013',
+    },
+    {
+      degree: 'DAE – Diploma of Associate Engineer (Electronics)',
+      institution: 'KPBTE · Peshawar',
+      years: '2007 – 2010',
+    },
+    {
+      degree: 'Matriculation (SSC) – Computer Science',
+      institution: 'BISE · Sargodha',
+      years: '2005 – 2006',
+    },
+  ] as EducationItem[],
   cvFileName: 'Arif-Mahmood-CV.pdf',
   cvPath: '/Arif-Mahmood-CV.pdf',
   avatarUrl: '/nav-avatar.jpg',
@@ -62,9 +91,10 @@ export const PERSONAL_INFO = {
   aboutImageUrl: '/about-portrait.jpg',
   cardImageUrl: '/arif-mahmood.jpg',
   github: 'https://github.com/arifranabk3',
+  linkedin: 'https://www.linkedin.com/in/arifmahmood',
   headline: 'Building Digital Products That Solve Real Business Problems.',
   supportingText:
-    "I'm Arif Mahmood, an AI-powered Full-Stack Developer with 13+ years of experience building scalable web applications, custom WordPress solutions and modern digital experiences.",
+    "I'm Arif Mahmood, an AI-powered Full-Stack Developer with 13+ years of experience building scalable web applications, Shopify & custom WordPress solutions, Linux VPS infrastructure, and modern digital experiences.",
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -393,6 +423,42 @@ export const PROJECTS: ProjectItem[] = [
     ],
     featured: false,
   },
+  {
+    id: 'katika',
+    slug: 'katika',
+    number: '10',
+    title: 'KATIKA',
+    tagline: 'Diaspora Business Directory, Marketplace & No-Code Site Builder',
+    category: 'SaaS Platform',
+    status: 'Live',
+    description:
+      'Laravel-based Black-owned business directory and multi-service marketplace built for the African diaspora, unifying AI-powered business discovery, geo-filtered neighbourhood listings, e-commerce, appointment scheduling, and Website Dreamer — a no-code website builder for small business owners.',
+    challenge:
+      'Independent diaspora business owners lacked a unified platform combining hyper-local discoverability, digital storefronts, booking workflows, and an accessible website creation tool without high technical overhead.',
+    solution:
+      'Engineered a full-stack Laravel marketplace featuring AI-assisted business search, zip-code and neighbourhood geo-filtering, integrated booking and commerce modules, and the Website Dreamer no-code storefront builder.',
+    architecture: [
+      'PHP / Laravel MVC architecture with modular marketplace, directory, and booking engines',
+      'AI-powered business search and geo-filtered indexing by neighbourhood and zip code',
+      'Website Dreamer no-code drag-and-drop site builder for small business owners',
+      'MySQL relational schema with integrated payment gateway and appointment scheduling',
+    ],
+    techStack: ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'Tailwind CSS', 'REST APIs', 'AI Search'],
+    features: [
+      'AI-powered business search across curated diaspora business categories',
+      'Geo-filtered directory listings by neighbourhood, city, and zip code',
+      'Integrated multi-vendor e-commerce marketplace and checkout system',
+      'Built-in service appointment scheduling for local merchants',
+      'Website Dreamer no-code website builder tailored for small business owners',
+    ],
+    liveUrl: 'https://katika.us',
+    metrics: [
+      { label: 'Platform Status', value: 'Live & Operational' },
+      { label: 'Core Stack', value: 'Laravel / PHP / MySQL' },
+      { label: 'Key Module', value: 'Website Dreamer Builder' },
+    ],
+    featured: false,
+  },
 ];
 
 export const CLIENT_WEBSITES: ClientWebsite[] = [
@@ -455,6 +521,13 @@ export const CLIENT_WEBSITES: ClientWebsite[] = [
     description: 'Online consumer retail shop featuring curated product collections.',
     role: 'WooCommerce Integration & Checkout Flow Optimization',
   },
+  {
+    name: 'Katika',
+    url: 'https://katika.us',
+    category: 'E-commerce',
+    description: 'Laravel-based Black-owned business directory and marketplace with AI business search, geo-filtered listings, appointment scheduling, and the Website Dreamer no-code builder.',
+    role: 'Laravel Full-Stack Development, AI Search, Marketplace & No-Code Website Builder',
+  },
 
   // Healthcare, Security & Professional Services
   {
@@ -499,123 +572,177 @@ export const CLIENT_WEBSITES: ClientWebsite[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     period: 'November 2020 – October 2026',
-    role: 'AI-Powered Full-Stack, UI/UX & WordPress Developer',
+    role: 'Senior Full-Stack Developer',
     company: 'Zam Solutions',
     location: 'Islamabad, Pakistan',
     isCurrent: false,
     responsibilities: [
-      'Architect and develop responsive and scalable web applications utilizing React, Next.js, PHP, and Laravel.',
-      'Design, engineer, and maintain custom WordPress themes and high-performance custom plugins.',
-      'Implement RESTful API integrations and build headless CMS content distribution pipelines.',
-      'Incorporate modern AI-assisted development workflows to accelerate code velocity, quality assurance, and automated scaffolding.',
+      'Architected and delivered 20+ custom WordPress themes and plugins from scratch using PHP, hooks/filters, REST API, and CPT architecture — reducing client time-to-launch by an average of 30%.',
+      'Integrated AI-assisted WordPress development workflows using Claude Code and Antigravity AI Editor to accelerate plugin scaffolding, debugging, and code review — cutting feature delivery time by up to 25%.',
+      'Developed and deployed Shopify e-commerce storefronts using Liquid, Shopify CLI, Theme App Extensions, and Storefront API, increasing client online revenue through optimized checkout flows and CRO.',
+      'Engineered headless CMS solutions combining Next.js front-ends with WordPress REST API back-ends, achieving sub-1s Time to First Byte (TTFB) on high-traffic, content-heavy platforms.',
+      'Designed and built Laravel-based web applications with custom RESTful APIs, authentication systems, and third-party CRM and payment gateway integrations.',
+      'Configured and managed Linux VPS infrastructure on Ubuntu and CentOS (Apache, Nginx, cPanel/WHM, SSL, DNS) supporting 15+ live production environments with 99.9% uptime SLA.',
+      'Optimized Core Web Vitals (LCP, CLS, INP) and implemented Technical SEO best practices — schema markup, canonical tags, XML sitemaps, and structured data — consistently achieving 90+ Google PageSpeed scores.',
+      'Translated Figma UI/UX prototypes into WCAG 2.1-compliant, pixel-perfect, responsive front-end interfaces using React, Tailwind CSS, and CSS3, reducing design-to-development revision cycles by 50%.',
+      'Led Git version control workflows, CI/CD pipeline management, and staging-to-production deployments for 10+ concurrent client projects with zero critical production outages.',
+      'Collaborated with cross-functional teams including designers, project managers, and clients to gather requirements, define technical specifications, and deliver projects on time and within budget.',
     ],
     achievements: [
-      'Improved mobile traffic by 50% through responsive design (attributed to CV experience).',
-      'Reduced website loading times by 40% through performance optimization (attributed to CV experience).',
+      'Delivered 20+ custom WordPress builds, reducing client time-to-launch by 30% and cutting delivery time 25% with AI workflows.',
+      'Maintained 99.9% uptime SLA across 15+ Linux VPS production environments and 10+ concurrent CI/CD client pipelines.',
+      'Consistently achieved 90+ Google PageSpeed scores and sub-1s TTFB on headless Next.js + WordPress platforms.',
+      'Reduced UI/UX design-to-development revision cycles by 50% with WCAG 2.1 React & Tailwind implementations.',
     ],
   },
   {
     period: 'August 2019 – October 2020',
-    role: 'UI/UX Designer / Developer',
+    role: 'UI/UX Designer & Front-End Developer',
     company: 'Spearhead Technology',
     location: 'Islamabad, Pakistan',
     responsibilities: [
-      'Designed high-fidelity application mockups, interactive wireframes, and responsive user interfaces in Figma and Photoshop.',
-      'Translated user research and product requirements into production-ready front-end code with clean HTML5, CSS3, and JavaScript.',
-      'Collaborated closely with backend engineers to integrate dynamic data into frontend views with strict usability standards.',
+      'Redesigned 8+ client websites in Adobe Photoshop and converted designs into fully responsive HTML5, CSS3, and Bootstrap front-ends, improving user engagement and session duration.',
+      'Built reusable UI component libraries that reduced front-end development time by 35% across repeat project types.',
+      'Ensured cross-browser compatibility and mobile responsiveness across all client deliverables using industry-standard front-end development practices.',
     ],
   },
   {
     period: 'October 2018 – July 2019',
-    role: 'Web Designer / Front-End Developer',
+    role: 'Web Designer & Front-End Developer',
     company: 'Irtifa Group (Wizkon)',
-    location: 'Pakistan',
+    location: 'Islamabad, Pakistan',
     responsibilities: [
-      'Engineered interactive, cross-browser compatible client websites and modern responsive web layouts.',
-      'Crafted custom CSS styling systems, fluid typography, and interactive components using vanilla JavaScript and jQuery.',
-      'Conducted speed optimization, image compression, and semantic HTML structuring across client properties.',
+      'Developed responsive, cross-browser-compatible front-end components for multiple client websites, maintaining visual consistency and brand alignment.',
+      'Collaborated with back-end development and design teams to integrate HTML/CSS layouts into CMS environments, streamlining the design-to-development handoff process.',
     ],
   },
   {
     period: 'April 2017 – September 2018',
-    role: 'Web Designer / Front-End Developer',
+    role: 'Web Designer & Front-End Developer',
     company: 'Global Technology Coverage',
-    location: 'Pakistan',
+    location: 'Rawalpindi, Pakistan',
     responsibilities: [
-      'Developed and maintained editorial publishing templates for high-traffic media and technology portals.',
-      'Optimized page delivery performance, ad placements, and mobile reading experiences.',
-      'Implemented custom social sharing features, newsletter signup integrations, and dynamic article recommendations.',
+      'Increased mobile traffic by 50% by implementing fully responsive, mobile-first web designs — directly improving organic search rankings and user acquisition.',
+      'Reduced average website load times by 40% through front-end performance optimization including image compression, CSS/JS minification, and elimination of render-blocking resources.',
     ],
   },
   {
     period: 'May 2013 – March 2017',
-    role: 'Web Designer / Front-End Developer',
+    role: 'Junior Web Designer & Front-End Developer',
     company: 'Zam Software Solutions',
-    location: 'Pakistan',
+    location: 'Islamabad, Pakistan',
     responsibilities: [
-      'Designed, built, and launched bespoke corporate websites, landing pages, and interactive client portals.',
-      'Customized WordPress installations, created child themes, and authored custom CSS templates.',
-      'Collaborated directly with business stakeholders to refine specifications and deliver projects on schedule.',
+      'Designed and developed 50+ website layouts across diverse industry verticals, building a comprehensive skill set in HTML, CSS, responsive design, and client communication.',
+      'Advanced from junior designer to full project ownership, independently managing client briefs, design iterations, and production-ready deliverables.',
     ],
   },
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    category: 'Full-Stack Development',
-    tagline: 'End-to-end web architectures, server-side frameworks, and reactive client applications.',
+    category: 'Full-Stack Development & Languages',
+    tagline: 'End-to-end web architectures, server-side frameworks, relational/NoSQL data, and reactive client applications.',
     skills: [
-      { name: 'Next.js', highlight: true },
-      { name: 'React', highlight: true },
+      { name: 'PHP', highlight: true },
+      { name: 'JavaScript (ES6+)', highlight: true },
       { name: 'TypeScript', highlight: true },
+      { name: 'Laravel', highlight: true },
+      { name: 'React.js', highlight: true },
+      { name: 'Next.js', highlight: true },
       { name: 'Node.js', highlight: true },
       { name: 'Express.js', highlight: true },
-      { name: 'PHP', highlight: true },
-      { name: 'Laravel', highlight: true },
-      { name: 'JavaScript', highlight: true },
-      { name: 'Tailwind CSS', highlight: true },
+      { name: 'MySQL', highlight: true },
       { name: 'MongoDB', highlight: true },
-      { name: 'MySQL' },
-      { name: 'HTML5' },
-      { name: 'CSS3' },
+      { name: 'HTML5 / CSS3' },
+      { name: 'Tailwind CSS', highlight: true },
       { name: 'Bootstrap' },
+      { name: 'Python (basic)' },
     ],
   },
   {
-    category: 'CMS, E-Commerce & Web Platforms',
-    tagline: 'Custom theme and plugin authoring, e-commerce storefronts, modern web builders, and headless CMS.',
+    category: 'WordPress, Shopify & Headless CMS',
+    tagline: 'Custom theme and plugin engineering, Shopify Liquid storefronts, modern web builders, and decoupled CMS.',
     skills: [
       { name: 'WordPress', highlight: true },
-      { name: 'Shopify', highlight: true },
-      { name: 'Webflow', highlight: true },
-      { name: 'Wix', highlight: true },
-      { name: 'WooCommerce', highlight: true },
       { name: 'Custom Themes', highlight: true },
       { name: 'Custom Plugins', highlight: true },
+      { name: 'Full Site Editing (FSE)' },
+      { name: 'Gutenberg' },
+      { name: 'Hooks & Filters' },
+      { name: 'Custom Post Types (CPT)' },
+      { name: 'WooCommerce', highlight: true },
+      { name: 'Shopify', highlight: true },
+      { name: 'Liquid Templates', highlight: true },
+      { name: 'Shopify CLI' },
+      { name: 'Theme App Extensions' },
+      { name: 'Sections Everywhere' },
+      { name: 'Storefront API' },
+      { name: 'GraphQL Admin API' },
+      { name: 'Shopify Plus' },
       { name: 'Headless CMS', highlight: true },
-      { name: 'RESTful APIs', highlight: true },
-      { name: 'API Integration' },
+      { name: 'Webflow' },
+      { name: 'Wix' },
     ],
   },
   {
-    category: 'UI/UX & Design Systems',
-    tagline: 'User-centric wireframing, high-fidelity design tools, responsive systems, and speed tuning.',
+    category: 'DevOps, Server & Version Control',
+    tagline: 'Linux VPS infrastructure management, containerized deployments, CI/CD pipelines, and Git workflows.',
+    skills: [
+      { name: 'Linux VPS (Ubuntu/CentOS)', highlight: true },
+      { name: 'Nginx / Apache', highlight: true },
+      { name: 'cPanel / WHM' },
+      { name: 'Docker', highlight: true },
+      { name: 'CI/CD Pipelines', highlight: true },
+      { name: 'SSH / SSL / TLS' },
+      { name: 'DNS Management' },
+      { name: 'Server Optimization' },
+      { name: 'Git / GitHub', highlight: true },
+      { name: 'GitLab / Bitbucket' },
+      { name: 'Code Review & Branching Strategy' },
+    ],
+  },
+  {
+    category: 'APIs, Integrations & AI Tooling',
+    tagline: 'RESTful & GraphQL API orchestration, payment/CRM webhooks, and AI-augmented development velocity.',
+    skills: [
+      { name: 'RESTful APIs', highlight: true },
+      { name: 'GraphQL', highlight: true },
+      { name: 'Webhooks', highlight: true },
+      { name: 'Third-Party API Integration' },
+      { name: 'Payment Gateways', highlight: true },
+      { name: 'CRM Integration' },
+      { name: 'Claude Code', highlight: true },
+      { name: 'Antigravity AI Editor', highlight: true },
+      { name: 'AI-Assisted Coding', highlight: true },
+      { name: 'Prompt Engineering' },
+    ],
+  },
+  {
+    category: 'Performance & Technical SEO',
+    tagline: 'Core Web Vitals optimization, 90+ PageSpeed engineering, structured data, and asset delivery tuning.',
+    skills: [
+      { name: 'Core Web Vitals (LCP, CLS, INP)', highlight: true },
+      { name: 'Google PageSpeed (90+)', highlight: true },
+      { name: 'Technical SEO', highlight: true },
+      { name: 'On-Page SEO' },
+      { name: 'Schema Markup' },
+      { name: 'XML Sitemaps & Canonical Tags' },
+      { name: 'Code Splitting & Caching' },
+      { name: 'Asset Optimization' },
+      { name: 'Mobile-First Development' },
+    ],
+  },
+  {
+    category: 'UI/UX, Design & Accessibility',
+    tagline: 'User-centric prototyping, responsive design systems, and WCAG 2.1 accessibility compliance.',
     skills: [
       { name: 'Figma', highlight: true },
+      { name: 'WCAG 2.1 Accessibility', highlight: true },
+      { name: 'Responsive Web Design', highlight: true },
       { name: 'Adobe Photoshop' },
       { name: 'Adobe Illustrator' },
-      { name: 'Responsive Design', highlight: true },
-      { name: 'Website Optimization', highlight: true },
-    ],
-  },
-  {
-    category: 'AI & Workflow Automation',
-    tagline: 'AI-augmented development methodologies, intelligent prompt architectures, and velocity tools.',
-    skills: [
-      { name: 'AI-Assisted Development', highlight: true },
-      { name: 'AI Integration', highlight: true },
-      { name: 'AI-Powered Coding', highlight: true },
-      { name: 'Development Workflow Automation', highlight: true },
+      { name: 'Cross-Browser Compatibility' },
+      { name: 'Agile Development' },
     ],
   },
 ];
@@ -630,32 +757,44 @@ export const SERVICES = [
   {
     title: 'Custom WordPress & Plugin Engineering',
     description:
-      'High-performance bespoke WordPress themes and plugins built from scratch without bloated page builders. Clean code tailored to exact business requirements.',
-    tags: ['WordPress', 'PHP', 'Custom Plugins', 'WooCommerce', 'Gutenberg'],
+      'High-performance bespoke WordPress themes and plugins built from scratch using hooks/filters, CPT, FSE, Gutenberg, and REST APIs without bloated page builders.',
+    tags: ['WordPress', 'PHP', 'Custom Plugins', 'WooCommerce', 'FSE / Gutenberg'],
   },
   {
-    title: 'Headless CMS & Decoupled Architecture',
+    title: 'Shopify E-Commerce & Storefronts',
     description:
-      'Decoupled publishing platforms connecting powerful content backends (WordPress, Laravel, Strapi) with lightning-fast Next.js frontend interfaces via RESTful and GraphQL APIs.',
-    tags: ['Headless CMS', 'Next.js', 'REST APIs', 'GraphQL', 'Omnichannel'],
+      'Conversion-focused Shopify and Shopify Plus storefronts built with Liquid templates, Shopify CLI, Theme App Extensions, Sections Everywhere, and Storefront/GraphQL APIs.',
+    tags: ['Shopify', 'Liquid', 'Shopify CLI', 'Storefront API', 'CRO'],
   },
   {
-    title: 'UI/UX Design to Production Code',
+    title: 'Headless CMS & API Architecture',
     description:
-      'Transforming high-fidelity Figma concepts into pixel-perfect, accessible, and responsive web interfaces with smooth micro-interactions and meticulous typography.',
-    tags: ['Figma', 'UI/UX', 'Tailwind CSS', 'Responsive', 'Accessibility'],
+      'Decoupled publishing platforms connecting WordPress, Laravel, and third-party CRM/payment systems with lightning-fast Next.js interfaces via REST and GraphQL for sub-1s TTFB.',
+    tags: ['Headless CMS', 'GraphQL', 'REST APIs', 'Webhooks', 'Payment Gateways'],
+  },
+  {
+    title: 'Linux VPS Infrastructure & DevOps',
+    description:
+      'End-to-end Ubuntu/CentOS VPS provisioning, Nginx/Apache tuning, cPanel/WHM, Docker, SSL/DNS, and Git CI/CD pipelines maintaining 99.9% uptime SLAs.',
+    tags: ['Linux VPS', 'Nginx / Apache', 'Docker', 'CI/CD', '99.9% Uptime'],
   },
   {
     title: 'Website Performance & Technical SEO',
     description:
-      'Comprehensive Core Web Vitals optimization, database query tuning, asset compression, and semantic HTML auditing to achieve sub-second load times and higher search visibility.',
-    tags: ['Core Web Vitals', 'PageSpeed', 'Technical SEO', 'Schema Markup'],
+      'Comprehensive Core Web Vitals (LCP, CLS, INP) optimization, schema markup, canonical tags, code splitting, and asset tuning consistently achieving 90+ Google PageSpeed scores.',
+    tags: ['Core Web Vitals', '90+ PageSpeed', 'Technical SEO', 'Schema Markup'],
+  },
+  {
+    title: 'UI/UX Design to Production Code',
+    description:
+      'Transforming Figma, Photoshop, and Illustrator prototypes into WCAG 2.1-compliant, pixel-perfect, cross-browser responsive interfaces in React and Tailwind CSS.',
+    tags: ['Figma', 'WCAG 2.1', 'Tailwind CSS', 'Responsive', 'UI/UX'],
   },
   {
     title: 'AI-Assisted Rapid Engineering',
     description:
-      'Leveraging cutting-edge AI coding workflows to prototype faster, automate repetitive engineering tasks, and deliver production-ready software in record timeframes.',
-    tags: ['AI Workflows', 'Automation', 'Rapid Prototyping', 'Prompt Engineering'],
+      'Leveraging Claude Code, Antigravity AI Editor, and structured prompt engineering to accelerate plugin scaffolding, code review, and feature delivery by up to 25%.',
+    tags: ['Claude Code', 'Antigravity AI Editor', 'AI Workflows', 'Prompt Engineering'],
   },
 ];
 

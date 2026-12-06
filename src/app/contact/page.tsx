@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Loader2, CheckCircle2, AlertCircle, FileDown, Sparkles } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Loader2, CheckCircle2, AlertCircle, FileDown, Sparkles, ExternalLink } from 'lucide-react';
 import { PERSONAL_INFO } from '@/data/portfolioData';
 
 export default function ContactPage() {
@@ -220,10 +220,29 @@ export default function ContactPage() {
               <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-surface-forestDark border border-surface-borderDark">
                 <MapPin className="w-4 h-4 text-accent-lime flex-shrink-0 mt-0.5" />
                 <div>
-                  <span className="text-ink-onDarkMuted block text-[10px] uppercase font-bold">Location</span>
-                  <span className="text-surface-pure font-bold text-xs">
+                  <span className="text-ink-onDarkMuted block text-[10px] uppercase font-bold">Location &amp; Availability</span>
+                  <span className="text-surface-pure font-bold text-xs block">
                     {PERSONAL_INFO.location}
                   </span>
+                  <span className="text-accent-lime text-[11px] block mt-0.5">
+                    {PERSONAL_INFO.availability} · Remote / Worldwide
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-surface-forestDark border border-surface-borderDark">
+                <ExternalLink className="w-4 h-4 text-accent-lime flex-shrink-0 mt-0.5" />
+                <div className="space-y-1">
+                  <span className="text-ink-onDarkMuted block text-[10px] uppercase font-bold">Profiles</span>
+                  <div className="flex flex-wrap items-center gap-3 text-xs">
+                    <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noopener noreferrer" className="text-surface-pure font-bold hover:text-accent-lime">
+                      LinkedIn
+                    </a>
+                    <span className="text-ink-onDarkMuted">·</span>
+                    <a href={PERSONAL_INFO.github} target="_blank" rel="noopener noreferrer" className="text-surface-pure font-bold hover:text-accent-lime">
+                      GitHub
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>

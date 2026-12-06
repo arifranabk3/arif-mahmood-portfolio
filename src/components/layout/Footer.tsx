@@ -81,7 +81,8 @@ export const Footer: React.FC = () => {
               <li><Link href="/projects/sellzy" className="hover:text-surface-pure transition-colors">02. SELLZY (Dev)</Link></li>
               <li><Link href="/projects/talentflow" className="hover:text-surface-pure transition-colors">03. TALENTFLOW (Dev)</Link></li>
               <li><Link href="/projects/ai-software" className="hover:text-surface-pure transition-colors">04. AISOFTWARE (Live)</Link></li>
-              <li><Link href="/projects" className="hover:text-accent-lime transition-colors font-bold text-accent-lime">View All 9 Platforms →</Link></li>
+              <li><Link href="/projects/katika" className="hover:text-surface-pure transition-colors">10. KATIKA (Live)</Link></li>
+              <li><Link href="/projects" className="hover:text-accent-lime transition-colors font-bold text-accent-lime">View All 10 Platforms →</Link></li>
             </ul>
           </div>
 
@@ -91,6 +92,7 @@ export const Footer: React.FC = () => {
               <li><Link href="/client-work" className="hover:text-surface-pure transition-colors">Selected Client Websites</Link></li>
               <li><Link href="/resume" className="hover:text-surface-pure transition-colors">Resume & Qualifications</Link></li>
               <li><a href={PERSONAL_INFO.cvPath} download className="hover:text-surface-pure transition-colors font-medium">Official CV (PDF)</a></li>
+              <li><a href={PERSONAL_INFO.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-surface-pure transition-colors">LinkedIn Profile</a></li>
               <li><a href={PERSONAL_INFO.github} target="_blank" rel="noopener noreferrer" className="hover:text-surface-pure transition-colors">GitHub Profile</a></li>
             </ul>
           </div>
@@ -102,10 +104,10 @@ export const Footer: React.FC = () => {
                 <MapPin className="w-3.5 h-3.5 text-accent-lime" /> {PERSONAL_INFO.location}
               </p>
               <p className="text-[11px] leading-relaxed">
-                BA, Punjab University Lahore (2011–2013)
+                BA, Punjab University (2011–2013) · DAE Electronics · SSC Comp. Science
               </p>
               <p className="text-[11px] text-ink-onDarkMuted">
-                Active in UTC+5 timezone, accommodating US, UK, EU, and APAC remote engineering overlaps.
+                {PERSONAL_INFO.languages} · Availability: {PERSONAL_INFO.availability}
               </p>
             </div>
           </div>
@@ -115,6 +117,10 @@ export const Footer: React.FC = () => {
         <div className="pt-8 border-t border-surface-borderCharcoal flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-ink-onDarkMuted">
           <p>© {new Date().getFullYear()} Arif Mahmood. All rights reserved.</p>
           <div className="flex items-center gap-4">
+            <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-accent-lime transition-colors">
+              LinkedIn
+            </a>
+            <span>·</span>
             <a href={PERSONAL_INFO.github} target="_blank" rel="noopener noreferrer" className="hover:text-accent-lime transition-colors flex items-center gap-1">
               <Github className="w-3.5 h-3.5" />
               <span>GitHub</span>
