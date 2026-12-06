@@ -91,7 +91,7 @@ export const PERSONAL_INFO = {
   aboutImageUrl: '/about-portrait.jpg',
   cardImageUrl: '/arif-mahmood.jpg',
   github: 'https://github.com/arifranabk3',
-  linkedin: 'https://www.linkedin.com/in/arifmahmood',
+  linkedin: 'https://www.linkedin.com/in/arif-mahmood-3b3968200/',
   headline: 'Building Digital Products That Solve Real Business Problems.',
   supportingText:
     "I'm Arif Mahmood, an AI-powered Full-Stack Developer with 13+ years of experience building scalable web applications, Shopify & custom WordPress solutions, Linux VPS infrastructure, and modern digital experiences.",

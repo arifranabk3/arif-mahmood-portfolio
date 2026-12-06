@@ -181,7 +181,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="text-accent-lime font-bold hover:underline text-xs font-mono inline-flex items-center gap-1"
                 >
-                  <span>in/arifmahmood</span>
+                  <span>in/arif-mahmood</span>
                   <ExternalLink className="w-3 h-3" />
                 </a>
               </div>
