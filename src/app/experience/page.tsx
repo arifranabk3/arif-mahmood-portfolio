@@ -87,13 +87,13 @@ export default function ExperiencePage() {
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-2">
-                    <span className={`text-xs font-mono px-3.5 py-1.5 rounded-full border flex items-center gap-1.5 font-medium ${
+                  <div className="flex items-center gap-2 flex-shrink-0">
+                    <span className={`text-xs font-mono px-4 py-1.5 rounded-full border inline-flex items-center gap-1.5 font-medium whitespace-nowrap ${
                       isCurrent 
                         ? 'bg-surface-forestDark border-surface-borderDark text-surface-pure' 
                         : 'bg-surface-soft border-surface-border text-ink-secondary'
                     }`}>
-                      <Calendar className="w-3.5 h-3.5 text-accent-forest" />
+                      <Calendar className="w-3.5 h-3.5 text-accent-forest flex-shrink-0" />
                       <span>{exp.period}</span>
                     </span>
                   </div>

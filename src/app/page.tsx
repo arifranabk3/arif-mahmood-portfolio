@@ -693,7 +693,7 @@ export default function RedesignedLightHomePage() {
                         {exp.company} <span className="text-ink-onDarkMuted font-normal">· {exp.location}</span>
                       </p>
                     </div>
-                    <span className="text-xs font-mono text-surface-pure px-3.5 py-1.5 rounded-full bg-surface-forest border border-surface-borderDark w-fit font-medium">
+                    <span className="text-xs font-mono text-surface-pure px-4 py-1.5 rounded-full bg-surface-forest border border-surface-borderDark w-fit font-medium whitespace-nowrap flex-shrink-0">
                       {exp.period}
                     </span>
                   </div>
